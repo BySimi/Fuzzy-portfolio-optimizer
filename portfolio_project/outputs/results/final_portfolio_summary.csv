@@ -1,0 +1,6 @@
+Portfolio,Annual Return,Annual Risk,Sharpe Ratio,Risk Level,Return Level,Best Feature
+Crisp - Min Variance,0.13446581651416872,0.10825828827624555,0.595481579661315,Low,Low,Lowest Risk
+Crisp - Max Sharpe,0.17317357943928524,0.12898916592369458,0.799862365962728,Low,Medium,Highest Sharpe
+Fuzzy - Conservative,0.16564982411356785,0.14976523344624976,0.6386650754154919,Medium,Medium,Stable & Diversified
+Fuzzy - Moderate,0.17144024211891912,0.15294372822091812,0.6632520555036733,High,Medium,Balanced
+Fuzzy - Aggressive,0.17162741099361165,0.16084791521674796,0.6318229916543543,High,Medium,Highest Growth

@@ -1,0 +1,5 @@
+Investor Type,Recommended Portfolio,Reason
+Risk Averse,Crisp - Min Variance,Lowest portfolio risk.
+Risk Neutral,Fuzzy - Moderate,Balanced risk and return.
+Growth Investor,Fuzzy - Aggressive,Suitable for aggressive investors seeking growth.
+Maximum Risk-Adjusted Return,Crisp - Max Sharpe,Highest Sharpe Ratio among all portfolios.
