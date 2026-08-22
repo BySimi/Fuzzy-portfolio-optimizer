@@ -1,0 +1,11 @@
+numpy>=1.26.0
+pandas>=2.0.0
+yfinance
+cvxpy>=1.4.0
+scikit-fuzzy==0.4.2
+transformers
+matplotlib>=3.8.0
+seaborn>=3.8.0
+plotly
+streamlit
+scipy
