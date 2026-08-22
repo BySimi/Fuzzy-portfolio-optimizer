@@ -1,0 +1,1 @@
+python -m streamlit run dashboard.py --server.fileWatcherType none
